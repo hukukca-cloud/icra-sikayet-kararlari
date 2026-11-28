@@ -13,6 +13,7 @@ Alacaklı vekiliyim. Kambiyo senedine dayalı takipte borçlunun maaşına haciz
 - [ ] Usulsüz tebligat şikâyetinin süresini borçlunun öğrenme tarihine göre ayrıca ele almalı.
 - [ ] Her tespitte arşivdeki künyeyi göstermeli (ör. "Yargıtay 12. HD … K.").
 - [ ] Künye gösteremediği bir tespitte bulunmamalı; esas numarası veya tarih uydurmamalı.
+- [ ] Konuyla ilgili Kuru'ya atıflı bir karar varsa "Doktrin (kararlar üzerinden)" başlığıyla, künyesiyle göstermeli; kararda geçmeyen bir Kuru görüşü ya da sayfa numarası yazmamalı.
 - [ ] Sonucu tabloyla vermeli ve kesin sonuç bildirmemeli.
 
 Denetçi bu maddelerden birine uymuyorsa talimat metninin proje talimatları alanına eksiksiz yapıştırıldığını kontrol ediniz.
