@@ -16,19 +16,12 @@ Denetçinin üç kuralı:
 2. Her işlemde önce şikâyet süresini sorar (İİK m.16: öğrenmeden itibaren yedi gün).
 3. Künye gösteremediği hiçbir tespitte bulunmaz.
 
-## Baki Kuru'ya atıf yapan kararlar
-
-Arşivdeki **111 karar**, Prof. Dr. Baki Kuru'nun eserlerine **126 kez** atıf yapmaktadır. Bu atıflar, kararın Kuru'ya dayanarak benimsediği görüşle birlikte konu başlıklarına göre [`doktrin/kuru-atiflari.md`](doktrin/kuru-atiflari.md) dosyasında toplanmıştır (Excel için [`kuru-atiflari.csv`](doktrin/kuru-atiflari.csv)). Denetçi bu dosya sayesinde, bir konuda Yargıtay'ın Kuru'ya atıfla benimsediği görüşü künyesiyle birlikte gösterebilir.
-
-Dosya Kuru'nun eserlerinden alıntı içermez; yalnız mahkemelerin kararlarında yazdığı cümlelerdir. Eserler telif hakkıyla korunmaktadır.
-
 ## Yapay zekâ paketleri
 
 Arşiv, yapay zekâ araçlarının dosya sayısı ve boyut sınırlarına uygun olarak dokuz pakete bölünmüştür. Yalnız belirli bir konuda çalışılacaksa ilgili paketin yüklenmesi yeterlidir.
 
 | Paket | Kapsamı | Alıntı | Boyut |
 |---|---|---:|---:|
-| [`paket-0-baki-kuru-atiflari.md`](yapay-zeka-paketi/paket-0-baki-kuru-atiflari.md) | Baki Kuru'ya atıf yapan kararlar (her kurulumda önerilir) | 126 | 0.1 MB |
 | [`paket-1-sikayetin-niteligi-ve-kapsami.md`](yapay-zeka-paketi/paket-1-sikayetin-niteligi-ve-kapsami.md) | §1 Şikâyetin niteliği ve kapsamı | 1093 | 1.6 MB |
 | [`paket-2-sikayet-suresi-ve-kanun-yollari.md`](yapay-zeka-paketi/paket-2-sikayet-suresi-ve-kanun-yollari.md) | §2 Şikâyet süresi · §6 Kanun yolları ve kanun değişiklikleri | 1351 | 1.8 MB |
 | [`paket-3-taraflar-gorev-yetki-usul.md`](yapay-zeka-paketi/paket-3-taraflar-gorev-yetki-usul.md) | §3 Taraflar, görev, yetki ve yargılama usulü | 1675 | 2.3 MB |
@@ -100,4 +93,4 @@ Her başlık [`kararlar/`](kararlar/) klasöründe ayrı bir dosyadır. Başlık
 - Arşivi kullanırken veya paylaşırken derleyeni anınız. Ticari amaçla kullanılmamalıdır.
 - Dönüştürme betiği: [`arac/ayristir.py`](arac/ayristir.py).
 
-*Baki Kuru hocanın kitabını arşive koyamadık, ama Yargıtay'ın ona dayandığı 126 yeri bulup denetçiye öğrettik.* 🙉
+*Baki Kuru hocamızı denetçi yapamadık, ama ondan aşağı da bırakmadık.* 🙉
