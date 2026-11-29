@@ -18,7 +18,7 @@ Denetçinin üç kuralı:
 
 ## Yapay zekâ paketleri
 
-Arşiv, yapay zekâ araçlarının dosya sayısı ve boyut sınırlarına uygun olarak dokuz pakete bölünmüştür. Yalnız belirli bir konuda çalışılacaksa ilgili paketin yüklenmesi yeterlidir.
+Arşiv, yapay zekâ araçlarının dosya sayısı ve boyut sınırlarına uygun olarak dokuz pakete bölünmüştür. Paketlerin hepsi birlikte yüklenebilir. **`paket-2` her zaman yüklenmelidir:** denetçinin süre kontrolü (yedi günlük süre, süresiz şikâyet, öğrenme tarihi, yok hükmündeki işlemler) bu paketteki kararlara dayanır.
 
 | Paket | Kapsamı | Alıntı | Boyut |
 |---|---|---:|---:|

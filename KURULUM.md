@@ -4,10 +4,10 @@ Bu rehber, arşivin kendi Claude veya ChatGPT hesabınızda bir proje olarak nas
 
 ## 1. Paketleri indiriniz
 
-[`yapay-zeka-paketi/`](yapay-zeka-paketi/) klasöründen ihtiyaç duyduğunuz paketleri indiriniz (her dosyada **Download raw file** düğmesi bulunur).
+[`yapay-zeka-paketi/`](yapay-zeka-paketi/) klasöründeki paketleri indiriniz (her dosyada **Download raw file** düğmesi bulunur).
 
-- **Bütün dosyalar için:** dokuz paketin tamamı.
-- **Yalnız belirli bir konu için:** ilgili paket ile süre kararlarını içeren `paket-2` birlikte. Örneğin haciz işlemleri için `paket-5` ve `paket-2`.
+- Paketlerin **hepsini** yükleyebilirsiniz.
+- **`paket-2` her zaman yüklenmelidir.** Denetçi her işlemde önce süreyi kontrol eder; yedi günlük şikâyet süresi, süresiz şikâyet, öğrenme tarihinin belirlenmesi ve yok hükmündeki işlemlere ilişkin kararlar bu pakettedir. Yalnız belirli bir konuda çalışacaksanız o konunun paketini `paket-2` ile birlikte yükleyiniz.
 
 ## 2. Projeyi oluşturunuz
 
